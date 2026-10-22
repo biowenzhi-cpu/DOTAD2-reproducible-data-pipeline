@@ -1,5 +1,14 @@
 # DOTAD 2.0 reproducible data release pipeline
 
+## October 2026 synchronization
+
+This repository includes the 22 October 2026 synchronization implementation and tests.
+The matching research archive is prepared locally and awaits upload to Zenodo.
+See [the synchronization guide](synchronization/README.md)
+for construction, validation, and the distinction between current release counts
+and the historical Table 2/S2 validation snapshot. The existing dataset DOI below
+identifies the base public archive, not a newly deposited synchronized version.
+
 DOTAD 2.0 is primarily accessed through the DOTAD web platform at https://i.uestc.edu.cn/DOTAD2.0/, which provides antibody-centered browsing, interactive developability analysis, sequence tools, statistics, visualization, and data downloads.
 
 This repository contains the reproducible build and validation code. It is not the primary DOTAD data portal.

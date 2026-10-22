@@ -25,7 +25,8 @@
       "name": "Jian Huang"
     }
   ],
-  "description": "Reproducible code for DOTAD 2.0. Primary platform: https://i.uestc.edu.cn/DOTAD2.0/",
+  "description": "Reproducible code for DOTAD 2.0 with the October 22 synchronization and package checker. The matching synchronized research archive awaits deposit. Primary platform: https://i.uestc.edu.cn/DOTAD2.0/",
+  "version": "2.0.0+local.20261022",
   "keywords": [
     "antibody developability",
     "data provenance",

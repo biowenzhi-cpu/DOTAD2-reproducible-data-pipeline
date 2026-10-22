@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: Please cite this software and the DOTAD 2.0 dataset.
+message: Cite this software and the associated DOTAD dataset. The dataset DOI identifies the base public archive; the synchronized research archive awaits deposit.
 title: DOTAD 2.0 reproducible data release pipeline
 type: software
-version: v2.0.0
+version: 2.0.0+local.20261022
 url: https://i.uestc.edu.cn/DOTAD2.0/
 repository-code: https://github.com/biowenzhi-cpu/DOTAD2-reproducible-data-pipeline
 identifiers:
 - type: doi
   value: 10.5281/zenodo.21742780
-  description: DOTAD 2.0 therapeutic antibody developability dataset
+  description: Base public DOTAD 2.0 dataset; the local synchronized package is not yet deposited
 authors:
 - family-names: Li
   given-names: Wenzhi

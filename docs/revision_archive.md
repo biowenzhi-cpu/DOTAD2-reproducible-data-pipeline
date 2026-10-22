@@ -1,4 +1,35 @@
-# Revised research archive validation
+# Research archive validation
+
+## Local synchronized package, 22 October 2026
+
+The local synchronized archive incorporates 65 approved metadata/sequence cell
+corrections and a portable field-provenance supplement. It has not been uploaded.
+The existing DOI below identifies the base public archive. See
+`../synchronization/README.md` for the build and checker commands.
+
+Current release: 4100 metadata rows; 9751 sequence rows; 8961 paired VH/VL records;
+8597 distinct paired fingerprints; 301 shared-pair groups with 665 members; 118647
+lineage edges. No identifiers were merged or renumbered.
+
+Table 1, Table 2 and Supplementary S2 retain the archived analysis/validation snapshot:
+299 groups, 659 members, 8601 distinct paired fingerprints, 118641 lineage edges
+and 61851 distinct `(output_table, output_record_id)` pairs, not assay comparisons.
+Original affected tables and manifests are retained in
+`analysis_derivatives/historical/validation snapshot/`, including the archived
+DOTAD 1.0 comparison (963 matches, 36 identical, 927 differing, 3137 unmatched rows).
+Historical analysis inputs, figures and benchmark scientific bytes are unchanged.
+The affinity documentation records FLAb collection attribution and retains
+applicable component-specific licence terms.
+
+The author-confirmed full resource has 324126 antibody entries, 2892561 developability
+annotations, 54952801 nonempty data cells and 4646788 source records. These totals
+were not recomputed and are separate from fixed-release rows and evidence associations.
+
+The field supplement records source comparisons and manual source verification.
+The 18 final source confirmations identify Thera-SAbDab; original evidence snapshot hashes are retained.
+Public source notes define the concise schema and sanitization of signed URLs.
+
+## Base public archive
 
 The research archive associated with https://doi.org/10.5281/zenodo.21742780 contains a revised source-preserving release and manuscript-associated analysis derivatives. Website records, historical manuscript-analysis matrices and source-stratified benchmark tasks have different scopes; their counts are not interchangeable.
 

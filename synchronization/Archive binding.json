@@ -1,0 +1,8 @@
+{
+  "archive_filename": "DOTAD2.0 research archive v2.0.0.zip",
+  "archive_sha256": "9922fea2da9ac3afe431c7860888f2928ad3900bad586c7144649027eeffff52",
+  "base_code_commit": "b30da2cded803288bdea084eb70c4c3ce1d64816",
+  "local_revision": "v2.0.0+local-sync.20261022",
+  "scope": "Local synchronized package; original primary-source pipeline not rerun",
+  "uploaded": false
+}

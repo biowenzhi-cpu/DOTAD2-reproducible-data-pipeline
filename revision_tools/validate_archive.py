@@ -4,6 +4,7 @@ import csv
 import hashlib
 import io
 import json
+import importlib.util
 from pathlib import Path, PurePosixPath
 import re
 from collections import Counter, defaultdict
@@ -76,6 +77,16 @@ def validate(path, baseline=None):
     data = path.read_bytes()
     outer = unzip(data)
     release = unzip(outer[RELEASE_ZIP])
+    if 'documentation/Synchronization.json' in outer:
+        checker = Path(__file__).with_name('check synchronized package.py')
+        if not checker.exists():
+            checker = Path(__file__).resolve().parents[1] / 'synchronization/check synchronized package.py'
+        spec = importlib.util.spec_from_file_location('synchronized_checker', checker)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        result = module.validate_members(outer, release, baseline.read_bytes() if baseline else None)
+        result.update(archive=path.name, sha256=sha(data), size_bytes=len(data))
+        return result
     assert 'README.md' in outer, 'Missing archive-entry README'
     assert 'documentation/LICENSES_AND_ATTRIBUTION.md' in outer, 'Missing layered rights statement'
     outer_n, release_n = verify_manifests(outer, release)
