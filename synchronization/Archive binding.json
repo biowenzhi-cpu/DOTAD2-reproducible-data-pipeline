@@ -3,6 +3,9 @@
   "archive_sha256": "9922fea2da9ac3afe431c7860888f2928ad3900bad586c7144649027eeffff52",
   "base_code_commit": "b30da2cded803288bdea084eb70c4c3ce1d64816",
   "local_revision": "v2.0.0+local-sync.20261022",
-  "scope": "Local synchronized package; original primary-source pipeline not rerun",
-  "uploaded": false
+  "scope": "Published synchronized archive; the original primary-source pipeline was not rerun.",
+  "uploaded": true,
+  "doi": "10.5281/zenodo.21742780",
+  "archive_size_bytes": 126691818,
+  "archive_md5": "b7e400182abcf5c83c90f5dcd9a95f5e"
 }

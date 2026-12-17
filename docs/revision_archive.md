@@ -1,17 +1,21 @@
 # Research archive validation
 
-## Local synchronized package, 22 October 2026
+## Published release
 
-The local synchronized archive incorporates 65 approved metadata/sequence cell
-corrections and a portable field-provenance supplement. It has not been uploaded.
-The existing DOI below identifies the base public archive. See
-`../synchronization/README.md` for the build and checker commands.
+The [published DOTAD 2.0 archive](https://doi.org/10.5281/zenodo.21742780)
+contains the fixed release and the analysis files. The file
+`DOTAD2.0 research archive v2.0.0.zip` has 126,691,818 bytes and MD5
+`b7e400182abcf5c83c90f5dcd9a95f5e`. The October build logs and files
+inside the ZIP describe its status at build time, before deposit.
+
+The [build and validation guide](../synchronization/README.md) covers the
+65 field corrections and the field-level provenance supplement.
 
 Current release: 4100 metadata rows; 9751 sequence rows; 8961 paired VH/VL records;
 8597 distinct paired fingerprints; 301 shared-pair groups with 665 members; 118647
 lineage edges. No identifiers were merged or renumbered.
 
-Table 1, Table 2 and Supplementary S2 retain the archived analysis/validation snapshot:
+The historical validation snapshot (Supplementary Figure S2) contains:
 299 groups, 659 members, 8601 distinct paired fingerprints, 118641 lineage edges
 and 61851 distinct `(output_table, output_record_id)` pairs, not assay comparisons.
 Original affected tables and manifests are retained in
@@ -21,15 +25,18 @@ Historical analysis inputs, figures and benchmark scientific bytes are unchanged
 The affinity documentation records FLAb collection attribution and retains
 applicable component-specific licence terms.
 
-The author-confirmed full resource has 324126 antibody entries, 2892561 developability
-annotations, 54952801 nonempty data cells and 4646788 source records. These totals
-were not recomputed and are separate from fixed-release rows and evidence associations.
+The fixed release has 9,751 core DOTAD IDs and 8,597 distinct normalized
+VH/VL pairs. Across the core source tables and the companion collection,
+there are 4,633,145 source rows and 54,946,709 populated data cells.
+The 85 affinity and binding datasets account for 4,606,707 of those rows.
+Rows, cells, IDs and sequence pairs count different things. None gives a
+count of unique therapeutic products across sources.
 
 The field supplement records source comparisons and manual source verification.
 The 18 final source confirmations identify Thera-SAbDab; original evidence snapshot hashes are retained.
 Public source notes define the concise schema and sanitization of signed URLs.
 
-## Base public archive
+## Public archive
 
 The research archive associated with https://doi.org/10.5281/zenodo.21742780 contains a revised source-preserving release and manuscript-associated analysis derivatives. Website records, historical manuscript-analysis matrices and source-stratified benchmark tasks have different scopes; their counts are not interchangeable.
 

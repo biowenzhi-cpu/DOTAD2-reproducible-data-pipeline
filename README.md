@@ -1,13 +1,22 @@
 # DOTAD 2.0 reproducible data release pipeline
 
-## October 2026 synchronization
+## Published archive
 
-This repository includes the 22 October 2026 synchronization implementation and tests.
-The matching research archive is prepared locally and awaits upload to Zenodo.
-See [the synchronization guide](synchronization/README.md)
-for construction, validation, and the distinction between current release counts
-and the historical Table 2/S2 validation snapshot. The existing dataset DOI below
-identifies the base public archive, not a newly deposited synchronized version.
+The [published DOTAD 2.0 archive](https://doi.org/10.5281/zenodo.21742780)
+contains the fixed release and the analysis files. The file
+`DOTAD2.0 research archive v2.0.0.zip` has 126,691,818 bytes and MD5
+`b7e400182abcf5c83c90f5dcd9a95f5e`. The October build logs and files
+inside the ZIP describe its status at build time, before deposit.
+
+The fixed release has 9,751 core DOTAD IDs and 8,597 distinct normalized
+VH/VL pairs. Across the core source tables and the companion collection,
+there are 4,633,145 source rows and 54,946,709 populated data cells.
+The 85 affinity and binding datasets account for 4,606,707 of those rows.
+Rows, cells, IDs and sequence pairs count different things. None gives a
+count of unique therapeutic products across sources.
+
+The [synchronization guide](synchronization/README.md) describes the build,
+checks and differences between the fixed release and the earlier validation snapshot.
 
 DOTAD 2.0 is primarily accessed through the DOTAD web platform at https://i.uestc.edu.cn/DOTAD2.0/, which provides antibody-centered browsing, interactive developability analysis, sequence tools, statistics, visualization, and data downloads.
 
